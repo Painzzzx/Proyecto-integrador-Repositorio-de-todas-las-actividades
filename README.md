@@ -1,4 +1,4 @@
-# Data Mart - Jardinería (`jardineria_dm`)
+# Data Mart - Jardinería (`jardineriadm`)
 
 Proyecto de creación, carga (ETL) y validación de calidad de datos para el Data Mart de **Jardinería** en MySQL, diseñado bajo un esquema en estrella.
 
